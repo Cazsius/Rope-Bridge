@@ -10,7 +10,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 public class ModLanguageProvider extends LanguageProvider {
 
 	public ModLanguageProvider(PackOutput packOutput) {
-		super(packOutput, Constants.MOD_ID, "en_us");
+		super(packOutput, "en_us");
 	}
 
 	@Override

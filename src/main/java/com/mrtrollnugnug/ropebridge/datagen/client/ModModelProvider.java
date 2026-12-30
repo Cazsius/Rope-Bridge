@@ -33,7 +33,7 @@ public class ModModelProvider extends ModelProvider {
 	public static final ModelTemplate ROPE_LADDER = ModelTemplates.create("ropebridge:rope_ladder", PLANK);
 
 	public ModModelProvider(PackOutput output) {
-		super(output, Constants.MOD_ID);
+		super(output);
 	}
 
 	@Override

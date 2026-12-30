@@ -25,11 +25,11 @@ public class RopeBridgeDataGen {
 
 	@SubscribeEvent
 	public static void gatherData(GatherDataEvent.Client event) {
-		event.createProvider(ModDataMapProvider::new);
+		event.addProvider(ModDataMapProvider::new);
 
-		event.createProvider(ModLanguageProvider::new);
-		event.createProvider(ModSoundProvider::new);
-		event.createProvider(ModModelProvider::new);
+		event.addProvider(ModLanguageProvider::new);
+		event.addProvider(ModSoundProvider::new);
+		event.addProvider(ModModelProvider::new);
 	}
 
 }

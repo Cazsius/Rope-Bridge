@@ -9,7 +9,7 @@ import net.neoforged.neoforge.common.data.SoundDefinitionsProvider;
 public class ModSoundProvider extends SoundDefinitionsProvider {
 
 	public ModSoundProvider(PackOutput packOutput) {
-		super(packOutput, Constants.MOD_ID);
+		super(packOutput);
 	}
 
 	@Override
