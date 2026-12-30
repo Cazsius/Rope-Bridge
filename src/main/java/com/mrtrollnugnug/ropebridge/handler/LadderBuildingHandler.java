@@ -120,8 +120,8 @@ public class LadderBuildingHandler {
 		if (player.getAbilities().instabuild || noCost) {
 			return;
 		}
-		player.getInventory().clearOrCountMatchingItems(stack -> stack.is(ContentHandler.rope.get()), ropeNeeded, player.inventoryMenu.getCraftSlots());
-		player.getInventory().clearOrCountMatchingItems(stack -> stack.getItem() == woodType.asItem(), woodNeeded, player.inventoryMenu.getCraftSlots());
+		player.getInventory().clearOrCountMatchingItems(stack -> stack.is(ContentHandler.rope.get()), false, ropeNeeded, player.inventoryMenu.getCraftSlots());
+		player.getInventory().clearOrCountMatchingItems(stack -> stack.getItem() == woodType.asItem(), false, woodNeeded, player.inventoryMenu.getCraftSlots());
 	}
 
 	private static boolean hasMaterials(Player player, int woodNeeded, int ropeNeeded,

@@ -15,7 +15,7 @@ import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 public class RopeBridge {
 
 	public RopeBridge(IEventBus eventBus, ModContainer container, Dist dist) {
-		container.registerConfig(ModConfig.Type.SERVER, ConfigHandler.SERVER_SPEC);
+		container.registerConfig(ModConfig.Type.SYNCED, ConfigHandler.SERVER_SPEC);
 
 		ContentHandler.BLOCKS.register(eventBus);
 		ContentHandler.ITEMS.register(eventBus);

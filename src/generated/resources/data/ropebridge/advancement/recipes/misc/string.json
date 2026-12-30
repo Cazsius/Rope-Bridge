@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ropebridge:string"
+        "recipes": "ropebridge:string"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

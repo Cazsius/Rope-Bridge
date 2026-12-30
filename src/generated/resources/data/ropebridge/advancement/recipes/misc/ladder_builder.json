@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ropebridge:ladder_builder"
+        "recipes": "ropebridge:ladder_builder"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
