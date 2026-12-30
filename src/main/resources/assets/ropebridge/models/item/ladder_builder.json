@@ -7,7 +7,7 @@
 		"tan": "ropebridge:item/tan",
 		"dark_tan": "ropebridge:item/darktan",
 		"grapple": "ropebridge:item/grap",
-		"rope": "ropebridge:block/rope_ladder",
+		"rope": "ropebridge:item/rope_ladder",
         "particle": "#grapple"
 	},
 	"elements": [

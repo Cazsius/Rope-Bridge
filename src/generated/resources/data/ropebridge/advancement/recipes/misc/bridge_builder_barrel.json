@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ropebridge:bridge_builder_barrel"
+        "recipes": "ropebridge:bridge_builder_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

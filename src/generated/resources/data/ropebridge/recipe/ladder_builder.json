@@ -1,6 +1,5 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
   "key": {
     "B": "ropebridge:bridge_builder_barrel",
     "H": "ropebridge:bridge_builder_handle",

@@ -53,7 +53,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "ropebridge:bridge_builder_handle"
+        "recipes": "ropebridge:bridge_builder_handle"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

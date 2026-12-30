@@ -1,4 +1,17 @@
-// 26.1	2026-03-25T17:35:07.090035	Loot Tables
+// 26.3	2026-12-30T23:30:11.7404849	Registries for Reloadable (ropebridge[0]): [ropebridge]
+db540b167bae6cde824b85677dc5ded91943a451 data/ropebridge/advancement/main/build_bridge.json
+f92ff3be11ce66644f0ef6f90f2edf74035c48c2 data/ropebridge/advancement/main/build_ladder.json
+5e4cd739bfc88735866ad2b085c4d92a91af2822 data/ropebridge/advancement/main/craft_bridge_builder.json
+db4aaf6595273b107287e7a6ce010147eec27972 data/ropebridge/advancement/main/craft_ladder_builder.json
+2aff318b13bb08d95a6fb6dc83a69a32da5c98f3 data/ropebridge/advancement/main/root.json
+52bbec246f6c0367574b9765797c19e35dc25e89 data/ropebridge/advancement/recipes/misc/bridge_builder_barrel.json
+15a4298029c56f5751f520d3420a3b5f77270eea data/ropebridge/advancement/recipes/misc/bridge_builder_handle.json
+544d565414e8439e96bd61ec7ce7b336cc5da0ab data/ropebridge/advancement/recipes/misc/bridge_builder_hook.json
+a96d9568aaacd4cf312a32cf01e895eba730def8 data/ropebridge/advancement/recipes/misc/ladder_builder.json
+069a430ed97c019b1254ac215633924cafb5f72e data/ropebridge/advancement/recipes/misc/ladder_hook.json
+5c3046273673fa1de641d385fbced8fa705eff8d data/ropebridge/advancement/recipes/misc/rope.json
+f29be3014e507045525c383ffd91f0cfc525ab92 data/ropebridge/advancement/recipes/misc/string.json
+fbb380b625a9754ebb65aea2daf1c788dfb29736 data/ropebridge/advancement/recipes/tools/bridge_builder.json
 2e45bf5bfd29981a8d91cbd11daef744025dc105 data/ropebridge/loot_table/blocks/acacia_bridge.json
 a945ae6faf4578e92f26ec12c817a129543d0572 data/ropebridge/loot_table/blocks/acacia_rope_ladder.json
 316c72b4fdb41a44bc55499d335ef33f3b63021b data/ropebridge/loot_table/blocks/bamboo_bridge.json
@@ -23,3 +36,11 @@ dd4cb3101c3211591a263b0218e39da2a416c57c data/ropebridge/loot_table/blocks/spruc
 d2b0e672e053aa5d4cea5fbfa4815ddae803a71e data/ropebridge/loot_table/blocks/spruce_rope_ladder.json
 f9ab7c7e5316b72ea2deb80f0e80edddd6281e02 data/ropebridge/loot_table/blocks/warped_bridge.json
 2aa0b804a73c092c2d5040c298737603b3789fce data/ropebridge/loot_table/blocks/warped_rope_ladder.json
+3e449865dee33576104e68144d4e4f8483b634cf data/ropebridge/recipe/bridge_builder.json
+a968730e0482df6d2b49aba0b77e32fd3b5d883f data/ropebridge/recipe/bridge_builder_barrel.json
+7380bf61a4373e996a3ae91a3428b0affc57da75 data/ropebridge/recipe/bridge_builder_handle.json
+8c987196ecef5808348ada2ed285a8239c901dcf data/ropebridge/recipe/bridge_builder_hook.json
+2e06434fb4bc2ea98355fdd20cbc574e91a740e6 data/ropebridge/recipe/ladder_builder.json
+a6fd45df0a6fec93bc75d0ec07fa1dfbc55f2e91 data/ropebridge/recipe/ladder_hook.json
+f0b9f5c5973c1d683f2132e694ad938665cba364 data/ropebridge/recipe/rope.json
+1c098f6b7ad7e828b57d4b97998787c4596c2796 data/ropebridge/recipe/string.json
